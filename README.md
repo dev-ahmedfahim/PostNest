@@ -55,8 +55,6 @@ src/
 ├── App.jsx
 ├── main.jsx
 
-
-
 ---
 
 ## 🔐 Firebase Configuration
@@ -65,10 +63,6 @@ Environment variables are stored in `.env.local`:
 
 VITE_FIREBASE_API_KEY=...
 VITE_FIREBASE_AUTH_DOMAIN=...
-
-yaml
-Copy
-Edit
 
 (These are secured and not exposed in the code.)
 
